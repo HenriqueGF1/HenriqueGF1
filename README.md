@@ -6,7 +6,7 @@
 <a href="mailto: goncalves.f.henrique@gmail.com" target="blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>  
 </p>
 
-Desenvolvedor de software com formação em Análise e Desenvolvimento de Software pela Faculdade Projeção, concluída em 2021, com uma trajetória de 4 anos de experiência na área de programação e atualmente estudando Computação em Nuvem.
+Desenvolvedor de software com formação em Análise e Desenvolvimento de Software pela Faculdade Projeção, concluída em 2021, com uma trajetória de 5 anos de experiência na área de programação e atualmente estudando Computação em Nuvem.
 
 No back-end, atuo com PHP (versões 5, 7 e 8) em sistemas legados e novos projetos, com ou sem frameworks, incluindo Laravel (versões 5 e 10). Modelando e utilizando banco de dados Oracle, desenvolvendo APIs REST e gerenciamento de ambientes com Docker. Atualmente, realizo manutenção em sistemas legados, implemento novas funcionalidades em sistemas não legados e contribuo para a evolução do Sistema de Gestão Financeira de Despesas das empresas do conglomerado do Banco de Brasília (BRB).
 
